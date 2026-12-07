@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "Falcon Theory Website",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "liveServer.settings.port": 8090,
+    "editor.tabSize": 2,
+    "editor.formatOnSave": true
+  }
+}

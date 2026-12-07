@@ -1,0 +1,1016 @@
+﻿/* Falcon Theory — Forest Green (#043322) & Champagne Gold (#D2B98F) Luxury Agency Theme */
+
+:root {
+  --bg-forest-deep: #022418;
+  --bg-forest: #043322;
+  --bg-forest-light: #0a5641;
+  --ivory: #F5F2E8;
+  --gold-accent: #D2B98F;
+  --ivory-muted: rgba(210, 185, 143, 0.72);
+  --emerald-glow: #D2B98F;
+  --glass-border: rgba(210, 185, 143, 0.18);
+}
+
+/* Subtle film grain overlay for high-end agency depth */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  pointer-events: none;
+  opacity: 0.028;
+  background-image: radial-gradient(rgba(210, 185, 143, 0.75) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #022418;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(210, 185, 143, 0.38);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(210, 185, 143, 0.75);
+}
+
+/* Clean Geometric Typography (Poppins + Plus Jakarta Sans) */
+body {
+  font-family: 'Poppins', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-editorial {
+  font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.font-stylish {
+  font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-luxury-serif {
+  font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Primary #D2B98F Champagne Gold CTA Button on Forest Green */
+.btn-indigo {
+  background: linear-gradient(135deg, #E8D7B8 0%, #D2B98F 55%, #B89B6A 100%);
+  color: #022418 !important;
+  box-shadow: 0 0 28px rgba(210, 185, 143, 0.28), inset 0 1px 0 rgba(255, 248, 232, 0.55);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, filter 0.32s ease;
+}
+.btn-indigo:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 10px 38px rgba(210, 185, 143, 0.38), 0 0 42px rgba(210, 185, 143, 0.45);
+  filter: brightness(1.05);
+}
+
+/* Active Service Card Gradient */
+.service-card-active {
+  background: linear-gradient(135deg, #0b5d47 0%, #043322 58%, #03241b 100%);
+  border-color: rgba(210, 185, 143, 0.55);
+  box-shadow: 0 24px 60px rgba(2, 36, 24, 0.75), 0 0 32px rgba(210, 185, 143, 0.18);
+}
+
+.service-card-idle {
+  background: rgba(4, 51, 34, 0.35);
+  border-color: rgba(210, 185, 143, 0.14);
+  backdrop-filter: blur(12px);
+}
+.service-card-idle:hover {
+  border-color: rgba(210, 185, 143, 0.48);
+  background: rgba(4, 51, 34, 0.68);
+  transform: translateX(6px);
+}
+
+/* Team Portrait Card */
+.team-card {
+  background: linear-gradient(180deg, rgba(4, 51, 34, 0.85) 0%, rgba(2, 36, 24, 0.96) 100%);
+  border: 1px solid rgba(210, 185, 143, 0.16);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.team-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(210, 185, 143, 0.58);
+  box-shadow: 0 25px 60px rgba(2, 36, 24, 0.55), 0 0 24px rgba(210, 185, 143, 0.12);
+}
+
+/* Horizon Arc */
+.horizon-arc {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 140%;
+  height: 220px;
+  border-top: 2px solid rgba(210, 185, 143, 0.48);
+  border-radius: 50% 50% 0 0;
+  background: radial-gradient(ellipse at top, rgba(210, 185, 143, 0.18) 0%, transparent 65%);
+  box-shadow: 0 -10px 45px rgba(210, 185, 143, 0.22);
+  pointer-events: none;
+}
+
+.tech-pill {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: rgba(210, 185, 143, 0.88);
+  letter-spacing: 0.04em;
+  padding: 0.5rem 1.25rem;
+  border-radius: 999px;
+  border: 1px solid rgba(210, 185, 143, 0.22);
+  background: rgba(4, 51, 34, 0.45);
+  transition: color 0.25s, border-color 0.25s, background 0.25s, transform 0.25s;
+}
+.tech-pill:hover {
+  color: #022418;
+  border-color: #D2B98F;
+  background: #D2B98F;
+  transform: translateY(-2px);
+}
+
+.marquee-track {
+  width: max-content;
+  animation: marqueeScroll 26s linear infinite;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Aurora Banner Background — Deep Forest Green + Emerald + Warm Ivory Glow */
+.aurora-banner {
+  background:
+    radial-gradient(ellipse 80% 90% at 85% 20%, rgba(245,242,232, 0.28), transparent 60%),
+    radial-gradient(ellipse 65% 80% at 20% 80%, rgba(245,242,232, 0.12), transparent 60%),
+    linear-gradient(135deg, #04291f 0%, #043322 52%, #021c14 100%);
+}
+
+/* Smooth About Image Animations */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(-1.5%, -1%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 14s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatGentle 7s ease-in-out 1.5s infinite;
+}
+
+/* ==================== ANIMATED FALCON WING LOGO ==================== */
+@keyframes wingGlideIn {
+  0% {
+    opacity: 0;
+    transform: translate(-10px, 8px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+@keyframes wingFloat {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(1.5px, -2px);
+  }
+}
+
+@keyframes logoLightPulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 10px rgba(210, 185, 143, 0.45));
+    opacity: 0.94;
+  }
+  50% {
+    filter: drop-shadow(0 0 24px rgba(210, 185, 143, 0.92));
+    opacity: 1;
+  }
+}
+
+.falcon-wing-logo {
+  animation: logoLightPulse 3.4s ease-in-out infinite;
+}
+
+/* Luxury Menu Font Style & Icon Hover */
+.font-menu-luxury {
+  font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+  letter-spacing: 0.04em;
+}
+.drawer-link {
+  position: relative;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), color 0.3s ease, text-shadow 0.3s ease;
+}
+.drawer-link:hover {
+  transform: translateX(8px);
+  text-shadow: 0 0 24px rgba(210, 185, 143, 0.45);
+}
+
+.falcon-wing-logo .wing-feather-1 {
+  animation: wingGlideIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both, wingFloat 4.5s ease-in-out 1s infinite;
+}
+.falcon-wing-logo .wing-feather-2 {
+  animation: wingGlideIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both, wingFloat 4.5s ease-in-out 1.2s infinite;
+}
+.falcon-wing-logo .wing-feather-3 {
+  animation: wingGlideIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both, wingFloat 4.5s ease-in-out 1.4s infinite;
+}
+
+.group:hover .falcon-wing-logo .wing-feather-1 {
+  transform: translate(3px, -3px);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.group:hover .falcon-wing-logo .wing-feather-2 {
+  transform: translate(2px, -1.5px);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1) 0.04s;
+}
+.group:hover .falcon-wing-logo .wing-feather-3 {
+  transform: translate(1px, 0px);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1) 0.08s;
+}
+
+/* ==================== LUXURY MOTION & SCROLL REVEAL SYSTEM ==================== */
+
+/* Top Scroll Progress Bar */
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2.5px;
+  width: 0%;
+  z-index: 99;
+  background: linear-gradient(90deg, #B89B6A, #D2B98F, #E8D7B8);
+  box-shadow: 0 0 14px rgba(210, 185, 143, 0.85);
+  transition: width 0.08s linear;
+}
+
+/* Animated Shimmer Gradient Text (Champagne Gold #D2B98F) */
+@keyframes textShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.text-shimmer {
+  background: linear-gradient(120deg, #B89B6A 0%, #D2B98F 28%, #E8D7B8 52%, #D2B98F 78%, #B89B6A 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: textShimmer 5s ease-in-out infinite;
+}
+
+/* Hero Staggered Entrance */
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(32px) scale(0.98);
+    filter: blur(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+.hero-stagger-1 {
+  animation: heroFadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+.hero-stagger-2 {
+  animation: heroFadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+.hero-stagger-3 {
+  animation: heroFadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.48s both;
+}
+.hero-stagger-4 {
+  animation: heroFadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.65s both;
+}
+
+/* Hero Ambient Orb Pulse & Watermark Drift */
+@keyframes orbPulse {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.16);
+    opacity: 0.38;
+  }
+}
+
+.hero-orb-pulse {
+  animation: orbPulse 8s ease-in-out infinite;
+}
+
+@keyframes watermarkDrift {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0) scale(1) rotate(0deg);
+  }
+  15% {
+    transform: translate3d(-4px, -3px, 0) scale(1.01) rotate(-0.25deg);
+  }
+  30% {
+    transform: translate3d(4px, -6px, 0) scale(1.018) rotate(0.25deg);
+  }
+  45% {
+    transform: translate3d(-3px, -10px, 0) scale(1.024) rotate(-0.2deg);
+  }
+  60% {
+    transform: translate3d(3px, -7px, 0) scale(1.02) rotate(0.2deg);
+  }
+  75% {
+    transform: translate3d(-2px, -4px, 0) scale(1.012) rotate(-0.15deg);
+  }
+  90% {
+    transform: translate3d(2px, -1px, 0) scale(1.005) rotate(0.1deg);
+  }
+}
+
+.hero-watermark-drift {
+  animation: watermarkDrift 7.5s ease-in-out infinite;
+}
+
+/* Scroll Indicator Line */
+@keyframes scrollLine {
+  0% {
+    transform: scaleY(0);
+    transform-origin: top;
+    opacity: 0;
+  }
+  45% {
+    transform: scaleY(1);
+    transform-origin: top;
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(0);
+    transform-origin: bottom;
+    opacity: 0;
+  }
+}
+
+.animate-scroll-line {
+  animation: scrollLine 2.1s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+/* Scroll Reveal Classes (only hidden once JS observer is active) */
+html.js-reveal-ready .reveal-up,
+html.js-reveal-ready .reveal-scale {
+  opacity: 0;
+  transition:
+    opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.85s ease;
+  will-change: opacity, transform;
+}
+
+html.js-reveal-ready .reveal-up {
+  transform: translateY(36px);
+}
+
+html.js-reveal-ready .reveal-scale {
+  transform: scale(0.94) translateY(20px);
+}
+
+html.js-reveal-ready .reveal-up.is-visible,
+html.js-reveal-ready .reveal-scale.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+.delay-500 { transition-delay: 500ms; }
+
+/* Luxury Interactive Card with Spotlight, 3D Tilt & Top Light Sweep */
+.luxury-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.42s ease,
+    background 0.35s ease;
+}
+
+.luxury-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    360px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(245,242,232, 0.14),
+    transparent 65%
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.luxury-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 65%;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, rgba(245,242,232, 0.9), rgba(245,242,232, 0.9), transparent);
+  transition: left 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.luxury-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(245,242,232, 0.5) !important;
+  box-shadow: 0 24px 60px rgba(2, 24, 18, 0.65), 0 0 28px rgba(245,242,232, 0.14), inset 0 1px 0 rgba(245,242,232, 0.14);
+}
+
+.luxury-card:hover::before {
+  opacity: 1;
+}
+
+.luxury-card:hover::after {
+  left: 140%;
+}
+
+/* ==================== ABOUT SECTION: FALCON WING ANIMATED BACKGROUND ==================== */
+@keyframes falconWingSoar {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-3deg) scale(1);
+  }
+  50% {
+    transform: translate3d(14px, -18px, 0) rotate(2deg) scale(1.045);
+  }
+}
+
+@keyframes falconFeatherPulse1 {
+  0%, 100% {
+    opacity: 0.14;
+    transform: translate(0, 0);
+  }
+  50% {
+    opacity: 0.28;
+    transform: translate(6px, -6px);
+  }
+}
+
+@keyframes falconFeatherPulse2 {
+  0%, 100% {
+    opacity: 0.11;
+    transform: translate(0, 0);
+  }
+  50% {
+    opacity: 0.24;
+    transform: translate(4px, -3px);
+  }
+}
+
+@keyframes falconFeatherPulse3 {
+  0%, 100% {
+    opacity: 0.08;
+    transform: translate(0, 0);
+  }
+  50% {
+    opacity: 0.2;
+    transform: translate(2px, 0px);
+  }
+}
+
+@keyframes flightTrailDash {
+  0% {
+    stroke-dashoffset: 1100;
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.55;
+  }
+  80% {
+    opacity: 0.45;
+  }
+  100% {
+    stroke-dashoffset: -1100;
+    opacity: 0;
+  }
+}
+
+@keyframes aboutOrbFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translate3d(24px, -20px, 0) scale(1.12);
+    opacity: 0.36;
+  }
+}
+
+@keyframes aboutSparkDrift {
+  0% {
+    transform: translateY(20px) translateX(0) scale(0.8);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.65;
+  }
+  75% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateY(-110px) translateX(28px) scale(1.15);
+    opacity: 0;
+  }
+}
+
+.about-falcon-bg-wing {
+  animation: falconWingSoar 11s ease-in-out infinite;
+  filter: drop-shadow(0 0 28px rgba(210, 185, 143, 0.25));
+  will-change: transform, filter;
+}
+
+.about-falcon-bg-wing .bg-feather-1 {
+  animation: falconFeatherPulse1 7s ease-in-out infinite;
+}
+
+.about-falcon-bg-wing .bg-feather-2 {
+  animation: falconFeatherPulse2 7s ease-in-out 0.6s infinite;
+}
+
+.about-falcon-bg-wing .bg-feather-3 {
+  animation: falconFeatherPulse3 7s ease-in-out 1.2s infinite;
+}
+
+.about-flight-trail {
+  stroke-dasharray: 280 820;
+  animation: flightTrailDash 9s linear infinite;
+}
+
+.about-flight-trail-delayed {
+  stroke-dasharray: 220 880;
+  animation: flightTrailDash 12s linear 3s infinite;
+}
+
+.about-flight-trail-slow {
+  stroke-dasharray: 180 920;
+  animation: flightTrailDash 15s linear 6s infinite;
+}
+
+.about-ambient-orb {
+  animation: aboutOrbFloat 10s ease-in-out infinite;
+}
+
+.about-spark {
+  animation: aboutSparkDrift 8s ease-in-out infinite;
+}
+
+/* ==================== HERO FLOATING SOCIAL MEDIA ICONS (Sequential One-By-One Animation) ==================== */
+@keyframes socialSeqFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.45;
+    border-color: rgba(245,242,232, 0.16);
+    box-shadow: 0 0 0 rgba(245,242,232, 0);
+  }
+  18% {
+    transform: translate3d(0, -10px, 0) scale(1.14);
+    opacity: 1;
+    border-color: rgba(245,242,232, 0.85);
+    box-shadow: 0 0 26px rgba(245,242,232, 0.35);
+  }
+  36% {
+    transform: translate3d(0, -4px, 0) scale(1);
+    opacity: 0.55;
+    border-color: rgba(245,242,232, 0.22);
+    box-shadow: 0 0 8px rgba(245,242,232, 0.1);
+  }
+}
+
+.hero-social-pill {
+  animation: socialSeqFloat 7.5s ease-in-out infinite;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.hero-social-pill:hover {
+  transform: translateY(-6px) scale(1.14);
+  opacity: 1 !important;
+  border-color: rgba(245,242,232, 0.9);
+  background: rgba(4, 51, 34, 0.92);
+  box-shadow: 0 12px 32px rgba(245,242,232, 0.32);
+}
+
+/* ==================== ABOUT CENTERED FALCON WING CLICK / TOUCH ANIMATION ==================== */
+@keyframes wingClickSweep1 {
+  0% { transform: translate(0, 0) scale(1); opacity: 0.18; }
+  40% { transform: translate(10px, -10px) scale(1.04); opacity: 0.68; }
+  100% { transform: translate(0, 0) scale(1); opacity: 0.18; }
+}
+
+@keyframes wingClickSweep2 {
+  0% { transform: translate(0, 0) scale(1); opacity: 0.14; }
+  45% { transform: translate(7px, -6px) scale(1.03); opacity: 0.58; }
+  100% { transform: translate(0, 0) scale(1); opacity: 0.14; }
+}
+
+@keyframes wingClickSweep3 {
+  0% { transform: translate(0, 0) scale(1); opacity: 0.11; }
+  50% { transform: translate(4px, -2px) scale(1.02); opacity: 0.5; }
+  100% { transform: translate(0, 0) scale(1); opacity: 0.11; }
+}
+
+@keyframes wingRippleExpand {
+  0% {
+    transform: translate(-50%, -50%) scale(0.65);
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.55);
+    opacity: 0;
+  }
+}
+
+.about-falcon-bg-wing.is-wing-lit {
+  filter: drop-shadow(0 0 46px rgba(210, 185, 143, 0.65));
+  transition: filter 0.35s ease;
+}
+
+.about-falcon-bg-wing.is-wing-lit .bg-feather-1 {
+  animation: wingClickSweep1 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.about-falcon-bg-wing.is-wing-lit .bg-feather-2 {
+  animation: wingClickSweep2 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards;
+}
+
+.about-falcon-bg-wing.is-wing-lit .bg-feather-3 {
+  animation: wingClickSweep3 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.16s forwards;
+}
+
+.about-wing-ripple {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 260px;
+  height: 260px;
+  border-radius: 9999px;
+  border: 1.5px solid rgba(210, 185, 143, 0.65);
+  box-shadow: 0 0 30px rgba(210, 185, 143, 0.32);
+  pointer-events: none;
+  animation: wingRippleExpand 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* ==================== COHESIVE FALCON-WING ANIMATIONS ACROSS ALL PAGES ==================== */
+@keyframes underlineShimmer {
+  0%, 100% {
+    opacity: 0.85;
+    transform: scaleX(1);
+    box-shadow: 0 0 14px rgba(210, 185, 143, 0.7);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleX(1.04);
+    box-shadow: 0 0 26px rgba(210, 185, 143, 0.95);
+  }
+}
+
+.hero-underline-sweep {
+  transform-origin: left center;
+  animation: underlineShimmer 3.2s ease-in-out infinite;
+}
+
+/* Diagonal Aerodynamic Wing Glide Reveal (used across index & all subpages) */
+html.js-reveal-ready .reveal-wing {
+  opacity: 0;
+  transform: translate3d(-18px, 26px, 0) scale(0.96);
+  transition:
+    opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.85s ease;
+  will-change: opacity, transform;
+}
+
+html.js-reveal-ready .reveal-wing.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Horizon Arc & Aurora Breathing */
+@keyframes horizonGlowPulse {
+  0%, 100% {
+    box-shadow: 0 -10px 45px rgba(245,242,232, 0.18);
+    border-top-color: rgba(245,242,232, 0.38);
+  }
+  50% {
+    box-shadow: 0 -16px 65px rgba(245,242,232, 0.34);
+    border-top-color: rgba(245,242,232, 0.65);
+  }
+}
+
+.horizon-arc {
+  animation: horizonGlowPulse 6s ease-in-out infinite;
+}
+
+@keyframes auroraShift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.aurora-banner {
+  background-size: 140% 140%;
+  animation: auroraShift 12s ease-in-out infinite;
+}
+
+/* Subtle Falcon Wing Feather-Sweep Hover on Buttons & Interactive Links */
+@keyframes wingPanelFade {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+[data-about-panel]:not(.hidden),
+.faq-answer:not(.hidden) {
+  animation: wingPanelFade 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Subpage Header / Section Entrance */
+@keyframes pageSectionGlide {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main > section:first-of-type {
+  animation: pageSectionGlide 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ==================== LIGHT CLICK-ANYWHERE FALCON FEATHER (ALL PAGES) ==================== */
+@keyframes clickFeatherLeaf {
+  0% {
+    transform: translate(-50%, -50%) translate3d(0, 0, 0) rotate(var(--r-start, 0deg)) scale(0.4);
+    opacity: 0.72;
+  }
+  45% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate(-50%, -50%) translate3d(var(--tx, 18px), var(--ty, -36px), 0) rotate(var(--r-end, 24deg)) scale(0.95);
+    opacity: 0;
+  }
+}
+
+.click-wing-feather {
+  position: fixed;
+  pointer-events: none;
+  z-index: 98;
+  filter: drop-shadow(0 0 8px rgba(245,242,232, 0.35));
+  animation: clickFeatherLeaf 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* ==================== ATTRACTIVE LUXURY MOTION POLISH (ALL PAGES) ==================== */
+#cursor-aura {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 440px;
+  height: 440px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(210, 185, 143, 0.14) 0%, rgba(210, 185, 143, 0.05) 45%, transparent 72%);
+  pointer-events: none;
+  z-index: 2;
+  transform: translate3d(-50%, -50%, 0);
+  will-change: transform;
+  mix-blend-mode: screen;
+}
+
+/* CTA Button Sheen Sweep */
+.btn-indigo {
+  position: relative;
+  overflow: hidden;
+}
+
+@keyframes btnSheen {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  35%, 100% {
+    transform: translateX(260%) skewX(-22deg);
+  }
+}
+
+.btn-indigo::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(245,242,232,0.45), transparent);
+  animation: btnSheen 4.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* 3D Perspective Tilt Support for Cards */
+.luxury-card,
+.team-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Subtle Glowing Top Accent on Hoverable Sections */
+section {
+  position: relative;
+}
+
+/* Metric & Stat Subtle Hover Lift */
+.hero-stagger-4 > div {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), text-shadow 0.35s ease;
+}
+.hero-stagger-4 > div:hover {
+  transform: translateY(-4px);
+  text-shadow: 0 0 22px rgba(210, 185, 143, 0.45);
+}
+
+/* 3-Column Service Pillar Card + Clean Hover/Touch Logo Visibility (No Animation) */
+.service-card-wing {
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+.service-card-wing path {
+  transition: fill-opacity 0.25s ease, stroke-opacity 0.25s ease;
+}
+.service-pillar-card:hover .service-card-wing path,
+.service-wing-trigger:hover .service-card-wing path,
+.service-wing-trigger.is-logo-active .service-card-wing path {
+  fill-opacity: 1 !important;
+  stroke-opacity: 1 !important;
+}
+.service-pillar-card:hover .service-card-wing,
+.service-wing-trigger:hover .service-card-wing,
+.service-wing-trigger.is-logo-active .service-card-wing {
+  transform: scale(1.08);
+  filter: drop-shadow(0 0 16px rgba(210, 185, 143, 0.8));
+}
+.touch-wing-svg.is-wing-lit {
+  filter: drop-shadow(0 0 26px rgba(210, 185, 143, 0.95));
+  transition: filter 0.3s ease;
+}
+.touch-wing-svg.is-wing-lit .wing-feather-1,
+.touch-wing-svg.is-wing-lit .bg-feather-1 {
+  animation: wingClickSweep1 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.touch-wing-svg.is-wing-lit .wing-feather-2,
+.touch-wing-svg.is-wing-lit .bg-feather-2 {
+  animation: wingClickSweep2 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards;
+}
+.touch-wing-svg.is-wing-lit .wing-feather-3,
+.touch-wing-svg.is-wing-lit .bg-feather-3 {
+  animation: wingClickSweep3 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.16s forwards;
+}
+
+/* ==================== ABOUT US SECTION ANIMATIONS ==================== */
+@keyframes aboutPillarSlide {
+  0% {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes aboutCardSheen {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+@keyframes aboutAccentExpand {
+  0% {
+    transform: scaleX(0);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+.about-accent-line {
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.15s, opacity 0.6s ease;
+}
+.is-visible .about-accent-line,
+.about-accent-line.is-visible {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+.about-pillar-row {
+  position: relative;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, background-color 0.35s ease;
+}
+.about-pillar-row:hover {
+  transform: translateX(8px);
+  border-color: rgba(210, 185, 143, 0.45);
+  background-color: rgba(4, 51, 34, 0.55);
+}
+
+.about-vm-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.42s ease;
+}
+.about-vm-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(210, 185, 143, 0.12), transparent);
+  transform: translateX(-120%) skewX(-18deg);
+  pointer-events: none;
+}
+.about-vm-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(210, 185, 143, 0.55);
+  box-shadow: 0 24px 60px rgba(2, 36, 24, 0.65), 0 0 28px rgba(210, 185, 143, 0.14);
+}
+.about-vm-card:hover::after {
+  animation: aboutCardSheen 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.about-value-card {
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.38s ease;
+}
+.about-value-card:hover {
+  transform: translateY(-5px) scale(1.015);
+  border-color: rgba(210, 185, 143, 0.55);
+  box-shadow: 0 18px 45px rgba(2, 36, 24, 0.6), 0 0 22px rgba(210, 185, 143, 0.12);
+}
